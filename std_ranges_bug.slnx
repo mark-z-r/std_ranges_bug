@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="std_ranges_bug.vcxproj" />
+  <Project Path="std_ranges_bug.vcxproj" Id="17cbb400-f520-42e5-af96-069278c70cd3" />
 </Solution>
